@@ -1,0 +1,10 @@
+import os, sys
+sys.path.append(".")
+from google import genai
+from dotenv import load_dotenv
+load_dotenv()
+
+client = genai.Client(api_key=os.getenv("GEMINI_API_KEY"))
+print("Available models:")
+for m in client.models.list():
+    print(" -", m.name)

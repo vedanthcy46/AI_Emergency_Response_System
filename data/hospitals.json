@@ -1,0 +1,42 @@
+[
+  {
+    "id": "H1",
+    "name": "City General Hospital",
+    "trauma_beds": 3,
+    "has_surgery": true,
+    "has_burn_unit": false,
+    "has_cardiac_unit": true,
+    "distance_km": 2.1,
+    "online": true
+  },
+  {
+    "id": "H2",
+    "name": "St. Luke's Medical Center",
+    "trauma_beds": 2,
+    "has_surgery": false,
+    "has_burn_unit": true,
+    "has_cardiac_unit": false,
+    "distance_km": 0.8,
+    "online": true
+  },
+  {
+    "id": "H3",
+    "name": "Memorial Hospital",
+    "trauma_beds": 5,
+    "has_surgery": true,
+    "has_burn_unit": true,
+    "has_cardiac_unit": true,
+    "distance_km": 4.5,
+    "online": true
+  },
+  {
+    "id": "H4",
+    "name": "Riverside Clinic",
+    "trauma_beds": 1,
+    "has_surgery": false,
+    "has_burn_unit": false,
+    "has_cardiac_unit": false,
+    "distance_km": 1.2,
+    "online": true
+  }
+]
